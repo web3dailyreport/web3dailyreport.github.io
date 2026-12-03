@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-US" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to get cross chain swap quote from the Acrossbridge API</title>
+<meta name="description" content="Request a cross-chain swap quote with POST /v1/quotes, then check its expiry, refund options and ordered wallet actions.">
+<link rel="canonical" href="https://web3dailyreport.github.io/acrossbridge-api-get-an-executable-cross-chain-swap-quote/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#120a17">
+<meta name="author" content="Blockfront Editorial"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Blockfront">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Acrossbridge API: Get an executable cross-chain swap quote">
+<meta property="og:description" content="Request a cross-chain swap quote with POST /v1/quotes, then check its expiry, refund options and ordered wallet actions.">
+<meta property="og:url" content="https://web3dailyreport.github.io/acrossbridge-api-get-an-executable-cross-chain-swap-quote/">
+<meta property="og:image" content="https://web3dailyreport.github.io/assets/covers/acrossbridge-api-get-an-executable-cross-chain-swap-quote-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Acrossbridge API: Get an executable cross-chain swap quote"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Acrossbridge API: Get an executable cross-chain swap quote">
+<meta name="twitter:description" content="Request a cross-chain swap quote with POST /v1/quotes, then check its expiry, refund options and ordered wallet actions.">
+<meta property="article:published_time" content="2026-12-03T22:56:27+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/s3a3a289c47.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Blockfront" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://web3dailyreport.github.io/acrossbridge-api-get-an-executable-cross-chain-swap-quote/#webpage",
+      "url": "https://web3dailyreport.github.io/acrossbridge-api-get-an-executable-cross-chain-swap-quote/",
+      "name": "How to get cross chain swap quote from the Acrossbridge API",
+      "isPartOf": {
+        "@id": "https://web3dailyreport.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://web3dailyreport.github.io/acrossbridge-api-get-an-executable-cross-chain-swap-quote/#article",
+      "headline": "Acrossbridge API: Get an executable cross-chain swap quote",
+      "isAccessibleForFree": true,
+      "description": "Request a cross-chain swap quote with POST /v1/quotes, then check its expiry, refund options and ordered wallet actions.",
+      "datePublished": "2026-12-03T22:56:27+00:00",
+      "dateModified": "2026-12-03T22:56:27+00:00",
+      "url": "https://web3dailyreport.github.io/acrossbridge-api-get-an-executable-cross-chain-swap-quote/",
+      "mainEntityOfPage": {
+        "@id": "https://web3dailyreport.github.io/acrossbridge-api-get-an-executable-cross-chain-swap-quote/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://web3dailyreport.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://web3dailyreport.github.io/#org"
+      },
+      "wordCount": 402,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://web3dailyreport.github.io/assets/covers/acrossbridge-api-get-an-executable-cross-chain-swap-quote-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://web3dailyreport.github.io/assets/covers/acrossbridge-api-get-an-executable-cross-chain-swap-quote-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://web3dailyreport.github.io/assets/covers/acrossbridge-api-get-an-executable-cross-chain-swap-quote-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://web3dailyreport.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Acrossbridge API: Get an executable cross-chain swap quote",
+          "item": "https://web3dailyreport.github.io/acrossbridge-api-get-an-executable-cross-chain-swap-quote/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://web3dailyreport.github.io/#org",
+      "name": "Blockfront",
+      "url": "https://web3dailyreport.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://web3dailyreport.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://web3dailyreport.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://web3dailyreport.github.io/how-we-report/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://web3dailyreport.github.io/#website",
+      "name": "Blockfront",
+      "url": "https://web3dailyreport.github.io/",
+      "publisher": {
+        "@id": "https://web3dailyreport.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Blockfront reports crypto news: Bitcoin and Ethereum, DeFi protocols, exchanges, regulation, security incidents, funding rounds and network upgrades."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s2c9485b" href="#main">Skip to main content</a>
+<header class="sd3343df">
+  <div class="s417c705">
+    <a class="s783b774" href="/">Blockfront</a>
+    <p class="s99472fa">Crypto markets, protocols and policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s1984bdb s258ddc5">
+  <div class="se79ce3a">
+    <h1 class="sa02954d">Acrossbridge API: Get an executable cross-chain swap quote</h1>
+<p class="scbb976d">Request a cross-chain swap quote with POST /v1/quotes, then check its expiry, refund options and ordered wallet actions.</p>    <div class="sa0676ec">
+      <span class="sd4c00f3">Blockfront Editorial</span>
+      <p class="s5866ebd"><time datetime="2026-12-03T22:56:27+00:00">Dec 3, 2026 · 22:56 UTC</time><span class="s06d038c">3 min read</span></p>
+    </div>
+  </div>
+<figure class="s8b27988"><img width="1200" height="630" fetchpriority="high" class="s76a7705" src="/assets/covers/acrossbridge-api-get-an-executable-cross-chain-swap-quote.jpg" alt="Acrossbridge API: Get an executable cross-chain swap quote"></figure>  <div class="s454fb01"><p>Acrossbridge’s POST /v1/quotes returns a cross-chain swap quote and the ordered actions a client needs to execute it. For a selected transfer, <a href="https://acrossbridge.dev" rel="noopener">acrossbridge.dev</a> lets a developer request that quote; Across uses relayers to fulfill transfer requests between supported networks. Treat the response as an execution plan: proceed only when the quote is current and the client can perform each required action.</p>
+<ol>
+<li><p>Choose an eligible token pair and confirm the client can handle the actions it may require. For example, use WETH on Ethereum as the origin and USDC on Optimism as the destination. Resolve each token to its chain ID and contract address, and confirm the wallet can approve tokens, provide required signatures and submit transactions on both networks.</p></li>
+<li><p>Send an authenticated POST request with the API key as a Bearer token. Set <code>amountType</code> to <code>exact_input</code>, provide the input in base units, and include the depositor and destination recipient.</p><p><code>curl -X POST "$API_URL/v1/quotes" \<br>-H "Authorization: Bearer $API_KEY" \<br>-H "Content-Type: application/json" \<br>-d '{"amountType":"exact_input","origin":{"token":{"chainId":1,"address":"0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"},"amount":"1000000000000000000","depositor":"0xYourWallet"},"destination":{"token":{"chainId":10,"address":"0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85"},"recipient":"0xRecipient"}}'</code></p><p>Replace the example wallet addresses with valid addresses. A quote is returned only when the requested route is available.</p></li>
+<li><p>Validate the response before showing an execution button. Compare the origin and destination token, chain, amount, depositor and recipient with the request. Review <code>destination.amount</code> as the expected output, <code>destination.minAmount</code> as the minimum, and the fee breakdown in <code>fee</code>. The [Across quote reference](https://docs.across.to/api-reference/v1/quotes/post) documents these fields and the execution actions.</p></li>
+<li><p>Check <code>expiresAt</code> and <code>refundTo</code>. The expiry marks when the client needs a replacement quote; refund destinations identify possible refund tokens, chains and recipients. Show those details with the quote so the user can assess the amount and destination before signing.</p></li>
+<li><p>Walk through <code>nextActions</code> in their returned order. They may call for an approval, a signature or a transaction, so the client must support each operation and its required chain. Keep the associated <code>orderId</code> with the plan for any later API call the actions require.</p><p>The quote is ready to return as an execution plan when it is unexpired, matches the requested assets and recipient, and every action is supported by the client. Across’ December 2026 migration guide deprecates the legacy Swap, suggested-fees and deposit-status APIs; build new quote flows around the current quote endpoint.</p></li>
+</ol>
+<p>Acrossbridge is useful here when the client needs a priced transfer and the wallet operations together: the response gives the developer one ordered plan to validate before passing it to the wallet.</p></div>
+  <aside class="sd7a0d45">
+    <h2 class="s45b955b">Related stories</h2>
+    <ul class="s4cfbfd4">
+<li><a href="/binance-opens-hong-kong-stock-trading-to-eligible-users/">Binance Opens Hong Kong Stock Trading to Eligible Users</a></li><li><a href="/liquidity-bridges-deliver-funds-before-rollup-withdrawals-settle/">Liquidity bridges deliver funds before rollup withdrawals settle</a></li><li><a href="/bitcoin-rebounds-above-60-000-after-novembers-24-slide/">Bitcoin rebounds above $60,000 after November’s 24% slide</a></li><li><a href="/payward-agrees-to-buy-tribe-capital/">Payward agrees to buy Tribe Capital</a></li>    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="s6d8bab8">
+  <div class="s21d2a1e">
+    <p class="s0024b40">Blockfront</p>
+    <nav class="s1cd1faf" aria-label="Site">
+<a href="/">Front page</a><a href="/archive/">All articles</a><a href="/about/">About us</a><a href="/privacy/">Privacy policy</a><a href="/how-we-report/">How we report</a>    </nav>
+    <p class="s2b5e948">Reporting and analysis — not a recommendation to buy or sell.</p>
+    <p class="s975e619">© 2026 Blockfront</p>
+  </div>
+</footer>
+</body>
+</html>
